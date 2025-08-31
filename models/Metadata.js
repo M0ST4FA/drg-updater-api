@@ -48,7 +48,7 @@ class Metadata {
   }
 
   getLatestVersionMetadata() {
-    return this.getVersionMetadataI(this.#length - 1);
+    return this.getVersionMetadataI(0);
   }
 
   // TODO: Adding metadata
