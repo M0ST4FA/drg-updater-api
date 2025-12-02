@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "bun": "^1.2.20",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "morgan": "^1.10.0"
   },
   "devDependencies": {
